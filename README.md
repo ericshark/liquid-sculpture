@@ -21,6 +21,6 @@ pnpm install --frozen-lockfile
 pnpm dev --port 3001
 ```
 
-Open [localhost:3001](http://localhost:3001). Use `pnpm build` for a production build.
+Open [localhost:3000](http://localhost:3000). If that port is taken, Next.js uses the next free one and prints it. Use `pnpm build` for a production build.
 
 [Deployment and configuration](docs/DEPLOYMENT.md)
